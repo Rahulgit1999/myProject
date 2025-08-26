@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Expence tracker</h1>
+        <form action="" id="expence_form">
+            <input type="text" id="expence_name" placeholder="enter expence name" required>
+            <input type="number" id="expence_amount" placeholder="anmount" required>
+            <button type="submit">Add Expence</button>
+        </form>
+        <h2>Expence</h2>
+        <ul id="expence_List"></ul>
+        <div id="total">
+            <h3>total:<span id="total_amt">0.00</span></h3>
+        </div>
+
+    </div>
+    <script src="./script.js"></script>
+</body>
+</html>

@@ -1,0 +1,97 @@
+/* Reset some defaults */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+/* Center the app in the page */
+body {
+    background: linear-gradient(135deg, #4facfe, #00f2fe);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+/* Container styling */
+.containner {
+    background-color: rgba(255, 255, 255, 0.9);
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.2);
+    text-align: center;
+    width: 90%;
+    max-width: 400px;
+}
+
+/* Heading */
+h1 {
+    color: #333;
+    margin-bottom: 20px;
+}
+
+/* Input and button container */
+.input_container {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+
+#city_input {
+    flex: 1;
+    padding: 10px;
+    font-size: 16px;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+    outline: none;
+    transition: border 0.2s;
+}
+
+#city_input:focus {
+    border: 1px solid #4facfe;
+}
+
+#get_weather_btn {
+    background-color: #4facfe;
+    color: white;
+    border: none;
+    padding: 10px 15px;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: background 0.3s;
+}
+
+#get_weather_btn:hover {
+    background-color: #3b8ed9;
+}
+
+/* Weather info */
+#weater_info h2 {
+    font-size: 24px;
+    color: #222;
+}
+
+#temparature {
+    font-size: 20px;
+    color: #555;
+}
+
+#desciption {
+    font-size: 18px;
+    color: #666;
+    text-transform: capitalize;
+}
+
+/* Error message */
+#errormsg {
+    color: red;
+    font-weight: bold;
+    margin-top: 10px;
+}
+
+/* Hide elements */
+.hidden {
+    display: none;
+}

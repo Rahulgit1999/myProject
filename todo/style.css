@@ -1,0 +1,83 @@
+body{
+    background-color: #2F4F4F;
+    color: blue;
+    margin: 0;
+      height: 100vh;
+      display: grid;
+      justify-content: center; /* Horizontal */
+      align-items: center;     /* Vertical */
+    
+}
+
+.container{
+    border: 1px solid white;
+    box-shadow: 0px 0px 5px 3px white;
+   width: 300px;
+      height: 200px;
+      background-color: lightblue;
+      text-align: center;
+
+      
+}
+ul{
+  width: 300px;
+  display: grid;
+  align-items: center;
+  justify-content: center;
+  padding: 0;
+  margin: 0;
+  
+}
+/* li{
+  border: 1px solid black;
+  border-radius: 2px;
+  background-color: #2F4F4F;
+  list-style-type: none;
+  color: aliceblue;
+  width: 250px;
+  margin: 5px;
+ text-align:center;
+ margin: 5px;
+
+ padding: 5px;
+ 
+} */
+li {
+    display: flex;                  /* arrange items in a row */
+    justify-content: space-between; /* push text left, button right */
+    align-items: center;            /* vertically center them */
+    padding: 8px 50px;
+    background: #f9f9f9;
+    margin: 2px;
+    
+    border-radius: 5px;
+}
+
+.task-text {
+    flex: 1; /* ensures text takes remaining space */
+}
+
+.delete-btn {
+    background: red;
+    color: white;
+    border: none;
+    padding: 5px 10px;
+    margin-left: 50px;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+
+.Div{
+  overflow: scroll;
+  width: 300px;
+  height: 100px;
+}
+.completed{
+  
+  text-decoration: line-through; /* Adds strike-through */
+  text-decoration-color: red;   /* Optional: red line */
+  text-decoration-thickness: 2px; /* Optional: thicker line */
+
+
+}
